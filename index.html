@@ -1,0 +1,1576 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+صدقة جارية عن روح أبي خالد إبراهيم بدر
+</title>
+
+<style>
+
+/* ==============================
+   الإعدادات الأساسية
+============================== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+
+  margin: 0;
+
+  min-height: 100vh;
+
+  font-family:
+    Arial,
+    Tahoma,
+    sans-serif;
+
+  direction: rtl;
+
+  background:
+
+    radial-gradient(
+      circle at top,
+      #3b2b1c 0%,
+      #211914 45%,
+      #120e0c 100%
+    );
+
+  color: white;
+
+}
+
+
+/* ==============================
+   الصفحة
+============================== */
+
+.app {
+
+  position: relative;
+
+  min-height: 100vh;
+
+  max-width: 500px;
+
+  margin: auto;
+
+  padding:
+    35px 20px 30px;
+
+  overflow: hidden;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  text-align: center;
+
+}
+
+
+/* زخارف الخلفية */
+
+.app::before {
+
+  content: "";
+
+  position: absolute;
+
+  width: 300px;
+
+  height: 300px;
+
+  top: -150px;
+
+  right: -150px;
+
+  border-radius: 50%;
+
+  background:
+    rgba(
+      212,
+      175,
+      97,
+      0.08
+    );
+
+  pointer-events: none;
+
+}
+
+
+.app::after {
+
+  content: "";
+
+  position: absolute;
+
+  width: 250px;
+
+  height: 250px;
+
+  bottom: -120px;
+
+  left: -120px;
+
+  border-radius: 50%;
+
+  background:
+    rgba(
+      212,
+      175,
+      97,
+      0.06
+    );
+
+  pointer-events: none;
+
+}
+
+
+/* ==============================
+   الهلال
+============================== */
+
+.islamic-icon {
+
+  width: 115px;
+
+  height: 115px;
+
+  margin-bottom: 20px;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background:
+
+    radial-gradient(
+      circle,
+      rgba(
+        212,
+        175,
+        97,
+        0.2
+      ),
+      rgba(
+        212,
+        175,
+        97,
+        0.04
+      )
+    );
+
+  border:
+    2px solid
+    #d4af61;
+
+  box-shadow:
+
+    0 0 20px
+    rgba(
+      212,
+      175,
+      97,
+      0.25
+    ),
+
+    inset 0 0 20px
+    rgba(
+      0,
+      0,
+      0,
+      0.4
+    );
+
+}
+
+
+.islamic-icon span {
+
+  font-size: 60px;
+
+  filter:
+
+    drop-shadow(
+      0 0 8px
+      rgba(
+        212,
+        175,
+        97,
+        0.6
+      )
+    );
+
+}
+
+
+/* ==============================
+   العنوان
+============================== */
+
+.header {
+
+  margin-bottom: 25px;
+
+  position: relative;
+
+  z-index: 2;
+
+}
+
+
+.header h1 {
+
+  margin:
+    0 0 10px;
+
+  font-size: 25px;
+
+  line-height: 1.5;
+
+  color: #f1d28a;
+
+  text-shadow:
+
+    0 2px 8px
+    rgba(
+      0,
+      0,
+      0,
+      0.7
+    );
+
+}
+
+
+.header p {
+
+  margin: 5px 0;
+
+  font-size: 22px;
+
+  font-weight: bold;
+
+  color: white;
+
+}
+
+
+.header span {
+
+  display: block;
+
+  margin-top: 8px;
+
+  font-size: 15px;
+
+  line-height: 1.7;
+
+  color: #ead9b0;
+
+}
+
+
+/* ==============================
+   دائرة العداد
+============================== */
+
+.counter-box {
+
+  width: 210px;
+
+  height: 210px;
+
+  border-radius: 50%;
+
+  border:
+    3px solid
+    #d4af61;
+
+  background:
+
+    radial-gradient(
+      circle,
+      rgba(
+        70,
+        52,
+        31,
+        0.95
+      ),
+      rgba(
+        25,
+        19,
+        14,
+        0.98
+      )
+    );
+
+  box-shadow:
+
+    0 0 30px
+    rgba(
+      212,
+      175,
+      97,
+      0.25
+    ),
+
+    inset 0 0 25px
+    rgba(
+      0,
+      0,
+      0,
+      0.6
+    );
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  margin-bottom: 25px;
+
+  position: relative;
+
+  z-index: 2;
+
+  transition:
+    transform 0.15s ease;
+
+}
+
+
+/* تأثير الضغط */
+
+.counter-box.pulse {
+
+  transform:
+    scale(1.04);
+
+}
+
+
+/* الرقم */
+
+#counter {
+
+  font-size: 65px;
+
+  font-weight: bold;
+
+  color: #f3d58b;
+
+  line-height: 1;
+
+  text-shadow:
+
+    0 2px 10px
+    rgba(
+      0,
+      0,
+      0,
+      0.6
+    );
+
+}
+
+
+/* النص */
+
+.tap-text {
+
+  margin-top: 12px;
+
+  font-size: 15px;
+
+  color: #f5ead0;
+
+}
+
+
+/* ==============================
+   اختيار الذكر
+============================== */
+
+.choose-text {
+
+  margin-bottom: 12px;
+
+  font-size: 17px;
+
+  font-weight: bold;
+
+  color: #f1d28a;
+
+}
+
+
+.dhikr-buttons {
+
+  display: grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  gap: 10px;
+
+  width: 100%;
+
+  max-width: 390px;
+
+}
+
+
+.dhikr-btn {
+
+  padding:
+    13px 8px;
+
+  border-radius: 12px;
+
+  border:
+    1px solid
+    #b99650;
+
+  background:
+    rgba(
+      30,
+      23,
+      17,
+      0.9
+    );
+
+  color: white;
+
+  font-size: 15px;
+
+  cursor: pointer;
+
+  transition:
+    all 0.2s ease;
+
+}
+
+
+.dhikr-btn:hover {
+
+  background:
+    rgba(
+      212,
+      175,
+      97,
+      0.2
+    );
+
+  transform:
+    translateY(-2px);
+
+}
+
+
+.dhikr-btn.active {
+
+  background:
+
+    linear-gradient(
+      135deg,
+      #d8b66a,
+      #a87d2f
+    );
+
+  color: #21170d;
+
+  font-weight: bold;
+
+  box-shadow:
+
+    0 4px 15px
+    rgba(
+      0,
+      0,
+      0,
+      0.35
+    );
+
+}
+
+
+/* الذكر الحالي */
+
+.current-dhikr {
+
+  margin-top: 18px;
+
+  padding:
+    10px 20px;
+
+  border-radius: 20px;
+
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.06
+    );
+
+  color: #ead9b0;
+
+  font-size: 14px;
+
+}
+
+
+.current-dhikr strong {
+
+  color: #f3d58b;
+
+  margin-right: 5px;
+
+}
+
+
+/* ==============================
+   زر التسبيح
+============================== */
+
+.tasbeeh-button {
+
+  margin-top: 18px;
+
+  width: 100%;
+
+  max-width: 390px;
+
+  padding: 18px;
+
+  border: none;
+
+  border-radius: 15px;
+
+  background:
+
+    linear-gradient(
+      135deg,
+      #d8b66a,
+      #a87d2f
+    );
+
+  color: #21170d;
+
+  font-size: 20px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  box-shadow:
+
+    0 6px 20px
+    rgba(
+      0,
+      0,
+      0,
+      0.4
+    );
+
+  transition:
+    all 0.15s ease;
+
+}
+
+
+.tasbeeh-button:active {
+
+  transform:
+    scale(0.96);
+
+}
+
+
+/* إعادة العداد */
+
+.reset-button {
+
+  margin-top: 10px;
+
+  padding:
+    9px 22px;
+
+  border:
+    1px solid
+    rgba(
+      255,
+      255,
+      255,
+      0.3
+    );
+
+  border-radius: 10px;
+
+  background:
+    rgba(
+      0,
+      0,
+      0,
+      0.3
+    );
+
+  color: white;
+
+  font-size: 14px;
+
+  cursor: pointer;
+
+}
+
+
+/* ==============================
+   المشاركة
+============================== */
+
+.share-title {
+
+  margin-top: 25px;
+
+  margin-bottom: 10px;
+
+  color: #f1d28a;
+
+  font-size: 16px;
+
+  font-weight: bold;
+
+}
+
+
+.share-buttons {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 10px;
+
+  width: 100%;
+
+  max-width: 390px;
+
+}
+
+
+.share-button {
+
+  width: 100%;
+
+  padding:
+    12px;
+
+  border-radius: 10px;
+
+  border:
+    1px solid
+    #d4af61;
+
+  background:
+    rgba(
+      212,
+      175,
+      97,
+      0.1
+    );
+
+  color: #f3d58b;
+
+  font-size: 15px;
+
+  cursor: pointer;
+
+  transition:
+    all 0.2s ease;
+
+}
+
+
+.share-button:hover {
+
+  background:
+    rgba(
+      212,
+      175,
+      97,
+      0.25
+    );
+
+  transform:
+    translateY(-2px);
+
+}
+
+
+.share-button:active {
+
+  transform:
+    scale(0.97);
+
+}
+
+
+/* ==============================
+   الدعاء
+============================== */
+
+.dua {
+
+  margin-top: 28px;
+
+  padding: 20px;
+
+  max-width: 390px;
+
+  border-radius: 15px;
+
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.05
+    );
+
+  border:
+    1px solid
+    rgba(
+      212,
+      175,
+      97,
+      0.25
+    );
+
+  line-height: 2;
+
+  font-size: 14px;
+
+  color: #f3e7c8;
+
+  box-shadow:
+
+    0 5px 20px
+    rgba(
+      0,
+      0,
+      0,
+      0.2
+    );
+
+}
+
+
+.dua-title {
+
+  margin-bottom: 8px;
+
+  font-size: 17px;
+
+  font-weight: bold;
+
+  color: #f1d28a;
+
+}
+
+
+/* النهاية */
+
+.footer {
+
+  margin-top: 25px;
+
+  font-size: 13px;
+
+  line-height: 1.8;
+
+  color: #cdbb96;
+
+}
+
+
+/* ==============================
+   الموبايل
+============================== */
+
+@media (max-width: 400px) {
+
+  .app {
+
+    padding:
+      25px 15px;
+
+  }
+
+
+  .islamic-icon {
+
+    width: 100px;
+
+    height: 100px;
+
+  }
+
+
+  .islamic-icon span {
+
+    font-size: 52px;
+
+  }
+
+
+  .header h1 {
+
+    font-size: 21px;
+
+  }
+
+
+  .header p {
+
+    font-size: 19px;
+
+  }
+
+
+  .counter-box {
+
+    width: 190px;
+
+    height: 190px;
+
+  }
+
+
+  #counter {
+
+    font-size: 55px;
+
+  }
+
+
+  .tasbeeh-button {
+
+    font-size: 18px;
+
+  }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="app">
+
+
+  <div class="islamic-icon">
+
+    <span>🌙</span>
+
+  </div>
+
+
+  <div class="header">
+
+    <h1>
+      صدقة جارية عن روح أبي 🤍
+    </h1>
+
+    <p>
+      خالد إبراهيم بدر
+    </p>
+
+    <span>
+      رحمه الله وغفر له وأسكنه فسيح جناته
+    </span>
+
+  </div>
+
+
+  <div
+    class="counter-box"
+    id="counterBox"
+  >
+
+    <div id="counter">
+      0
+    </div>
+
+    <div class="tap-text">
+      عدد التسبيحات
+    </div>
+
+  </div>
+
+
+  <div class="choose-text">
+    اختر الذكر
+  </div>
+
+
+  <div class="dhikr-buttons">
+
+
+    <button
+      class="dhikr-btn active"
+      onclick="selectDhikr('سبحان الله', this)"
+    >
+      سبحان الله
+    </button>
+
+
+    <button
+      class="dhikr-btn"
+      onclick="selectDhikr('الحمد لله', this)"
+    >
+      الحمد لله
+    </button>
+
+
+    <button
+      class="dhikr-btn"
+      onclick="selectDhikr('الله أكبر', this)"
+    >
+      الله أكبر
+    </button>
+
+
+    <button
+      class="dhikr-btn"
+      onclick="selectDhikr('لا إله إلا الله', this)"
+    >
+      لا إله إلا الله
+    </button>
+
+
+  </div>
+
+
+  <div class="current-dhikr">
+
+    <span>
+      الذكر الحالي:
+    </span>
+
+    <strong id="currentDhikr">
+      سبحان الله
+    </strong>
+
+  </div>
+
+
+  <button
+    class="tasbeeh-button"
+    onclick="incrementCounter()"
+  >
+    اضغط للتسبيح
+  </button>
+
+
+  <button
+    class="reset-button"
+    onclick="resetCounter()"
+  >
+    ↻ إعادة العداد
+  </button>
+
+
+  <div class="share-title">
+    شارك الأجر 🤍
+  </div>
+
+
+  <div class="share-buttons">
+
+
+    <button
+      class="share-button"
+      onclick="shareWhatsApp()"
+    >
+      💬 مشاركة على واتساب
+    </button>
+
+
+    <button
+      class="share-button"
+      onclick="shareFacebook()"
+    >
+      📘 مشاركة على فيسبوك
+    </button>
+
+
+    <button
+      class="share-button"
+      onclick="copyLink()"
+    >
+      🔗 نسخ رابط السبحة
+    </button>
+
+
+  </div>
+
+
+  <div class="dua">
+
+    <div class="dua-title">
+      🤲 دعاء لوالدي
+    </div>
+
+    اللهم اغفر له وارحمه،
+    وعافه واعف عنه،
+    وأكرم نزله ووسع مدخله،
+    واغسله بالماء والثلج والبرد،
+    ونقه من الخطايا كما نقيت الثوب الأبيض من الدنس،
+    اللهم اجعل قبره روضة من رياض الجنة،
+    واجمعنا به في جنات النعيم.
+
+  </div>
+
+
+  <div class="footer">
+
+    اللهم اجعل ثواب هذا الذكر صدقة جارية عن روحه 🤍
+
+  </div>
+
+
+</div>
+
+
+<script>
+
+
+/* ==========================================
+   إعدادات السبحة
+========================================== */
+
+
+let count = 0;
+
+let selectedDhikr =
+  "سبحان الله";
+
+
+/* عناصر الصفحة */
+
+const counter =
+  document.getElementById(
+    "counter"
+  );
+
+
+const currentDhikr =
+  document.getElementById(
+    "currentDhikr"
+  );
+
+
+const counterBox =
+  document.getElementById(
+    "counterBox"
+  );
+
+
+/* ==========================================
+   تحميل البيانات المحفوظة
+========================================== */
+
+
+const savedCount =
+  localStorage.getItem(
+    "tasbeehCount"
+  );
+
+
+const savedDhikr =
+  localStorage.getItem(
+    "selectedDhikr"
+  );
+
+
+if (
+  savedCount !== null
+) {
+
+  count =
+    parseInt(
+      savedCount
+    );
+
+  counter.textContent =
+    count;
+
+}
+
+
+if (
+  savedDhikr !== null
+) {
+
+  selectedDhikr =
+    savedDhikr;
+
+  currentDhikr.textContent =
+    selectedDhikr;
+
+
+  const savedButtons =
+    document.querySelectorAll(
+      ".dhikr-btn"
+    );
+
+
+  savedButtons.forEach(
+    function(button) {
+
+      if (
+        button.textContent.trim()
+        === selectedDhikr
+      ) {
+
+        button.classList.add(
+          "active"
+        );
+
+      }
+
+      else {
+
+        button.classList.remove(
+          "active"
+        );
+
+      }
+
+    }
+  );
+
+}
+
+
+/* ==========================================
+   زيادة العداد
+========================================== */
+
+
+function incrementCounter() {
+
+
+  count++;
+
+
+  counter.textContent =
+    count;
+
+
+  localStorage.setItem(
+
+    "tasbeehCount",
+
+    count
+
+  );
+
+
+  counterBox.classList.add(
+    "pulse"
+  );
+
+
+  setTimeout(
+
+    function() {
+
+      counterBox.classList.remove(
+        "pulse"
+      );
+
+    },
+
+    150
+
+  );
+
+
+  if (
+    navigator.vibrate
+  ) {
+
+    navigator.vibrate(
+      30
+    );
+
+  }
+
+}
+
+
+/* ==========================================
+   إعادة العداد
+========================================== */
+
+
+function resetCounter() {
+
+
+  const confirmReset =
+    confirm(
+      "هل تريد إعادة العداد إلى الصفر؟"
+    );
+
+
+  if (
+    confirmReset
+  ) {
+
+
+    count = 0;
+
+
+    counter.textContent =
+      count;
+
+
+    localStorage.setItem(
+
+      "tasbeehCount",
+
+      0
+
+    );
+
+  }
+
+}
+
+
+/* ==========================================
+   اختيار الذكر
+========================================== */
+
+
+function selectDhikr(
+
+  dhikr,
+
+  button
+
+) {
+
+
+  selectedDhikr =
+    dhikr;
+
+
+  currentDhikr.textContent =
+    selectedDhikr;
+
+
+  localStorage.setItem(
+
+    "selectedDhikr",
+
+    selectedDhikr
+
+  );
+
+
+  count = 0;
+
+
+  counter.textContent =
+    count;
+
+
+  localStorage.setItem(
+
+    "tasbeehCount",
+
+    0
+
+  );
+
+
+  const buttons =
+    document.querySelectorAll(
+
+      ".dhikr-btn"
+
+    );
+
+
+  buttons.forEach(
+
+    function(btn) {
+
+      btn.classList.remove(
+        "active"
+      );
+
+    }
+
+  );
+
+
+  button.classList.add(
+    "active"
+  );
+
+
+  if (
+    navigator.vibrate
+  ) {
+
+    navigator.vibrate(
+      20
+    );
+
+  }
+
+}
+
+
+/* ==========================================
+   مشاركة واتساب
+========================================== */
+
+
+function shareWhatsApp() {
+
+
+  const text =
+
+    "🤍 صدقة جارية عن روح أبي خالد إبراهيم بدر\n\n" +
+
+    "شاركني الأجر بذكر الله والدعاء له 🤲\n\n" +
+
+    "سبّح واذكر الله واحتسب الأجر.\n\n" +
+
+    window.location.href;
+
+
+  const whatsappUrl =
+
+    "https://wa.me/?text=" +
+
+    encodeURIComponent(
+      text
+    );
+
+
+  window.open(
+
+    whatsappUrl,
+
+    "_blank"
+
+  );
+
+}
+
+
+/* ==========================================
+   مشاركة فيسبوك
+========================================== */
+
+
+function shareFacebook() {
+
+
+  const url =
+
+    encodeURIComponent(
+
+      window.location.href
+
+    );
+
+
+  const facebookUrl =
+
+    "https://www.facebook.com/sharer/sharer.php?u=" +
+
+    url;
+
+
+  window.open(
+
+    facebookUrl,
+
+    "_blank"
+
+  );
+
+}
+
+
+/* ==========================================
+   نسخ الرابط
+========================================== */
+
+
+function copyLink() {
+
+
+  const url =
+    window.location.href;
+
+
+  if (
+
+    navigator.clipboard &&
+
+    window.isSecureContext
+
+  ) {
+
+
+    navigator.clipboard.writeText(
+
+      url
+
+    )
+
+
+    .then(
+
+      function() {
+
+        alert(
+          "تم نسخ رابط السبحة 🤍"
+        );
+
+      }
+
+    )
+
+
+    .catch(
+
+      function() {
+
+        fallbackCopy();
+
+      }
+
+    );
+
+
+  }
+
+  else {
+
+
+    fallbackCopy();
+
+  }
+
+}
+
+
+/* ==========================================
+   طريقة بديلة للنسخ
+========================================== */
+
+
+function fallbackCopy() {
+
+
+  const textArea =
+    document.createElement(
+      "textarea"
+    );
+
+
+  textArea.value =
+    window.location.href;
+
+
+  textArea.style.position =
+    "fixed";
+
+
+  textArea.style.left =
+    "-999999px";
+
+
+  document.body.appendChild(
+    textArea
+  );
+
+
+  textArea.focus();
+
+
+  textArea.select();
+
+
+  try {
+
+
+    document.execCommand(
+      "copy"
+    );
+
+
+    alert(
+      "تم نسخ رابط السبحة 🤍"
+    );
+
+
+  }
+
+  catch (error) {
+
+
+    alert(
+      "انسخي الرابط من شريط المتصفح وشاركيه 🤍"
+    );
+
+
+  }
+
+
+  document.body.removeChild(
+    textArea
+  );
+
+}
+
+
+</script>
+
+
+</body>
+
+</html>
